@@ -1,0 +1,4 @@
+order_id,customer_id,region,amount,last_updated
+6,C006,NA,450,2025-11-03 08:15:00
+7,C007,APAC,200,2025-11-03 09:45:00
+3,C003,APAC,170,2025-11-03 11:00:00

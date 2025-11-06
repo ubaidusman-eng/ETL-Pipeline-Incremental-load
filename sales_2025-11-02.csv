@@ -1,0 +1,4 @@
+order_id,customer_id,region,amount,last_updated
+4,C004,NA,250,2025-11-02 09:40:00
+5,C005,EU,300,2025-11-02 10:30:00
+2,C002,EU,400,2025-11-02 13:00:00

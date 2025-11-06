@@ -1,3 +1,3 @@
-order_id,customer_id,region,amount,last_updated
-8,C008,EU,220,2025-11-04 08:30:00
-2,C002,EU,450,2025-11-04 09:00:00
+﻿order_id,customer_id,region,amount,last_updated,is_origin
+8,C008,EU,220,11/4/2025 8:30,1
+2,C002,EU,450,11/4/2025 9:00,0
